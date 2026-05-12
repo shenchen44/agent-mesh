@@ -1,0 +1,26 @@
+[project]
+name = "agent-mesh"
+version = "0.1.0"
+description = "Agent-driven organizational collaboration network"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn>=0.34",
+    "sqlalchemy>=2.0",
+    "psycopg[binary]>=3.2",
+    "pydantic>=2.11",
+    "pydantic-settings>=2.8",
+    "httpx>=0.28",
+    "openai>=1.70",
+    "gitpython>=3.1",
+    "numpy>=1.26",
+    "rich>=13.9",
+    "click>=8.1",
+]
+
+[project.scripts]
+agent-mesh = "agent_mesh.cli:cli"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"

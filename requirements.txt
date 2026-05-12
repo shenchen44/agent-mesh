@@ -1,0 +1,14 @@
+fastapi==0.115.12
+uvicorn[standard]==0.34.0
+sqlalchemy==2.0.39
+psycopg[binary]==3.2.6
+alembic==1.15.2
+pydantic==2.11.2
+pydantic-settings==2.8.1
+httpx==0.28.1
+openai==1.70.0
+gitpython==3.1.44
+numpy==1.26.4
+rich==13.9.4
+click==8.1.8
+pytest==8.3.5
